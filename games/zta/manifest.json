@@ -1,0 +1,19 @@
+{
+  "id": "zta",
+  "name": "Zajeb To Auto",
+  "channels": {
+    "testing": {
+      "version": "0.29.12.2026",
+      "description": "ZTA alpha 29122026",
+      "changelog": "Pierwsza wersja w launcherze.",
+      "packages": [{
+        "platform": "windows",
+        "arch": "x64",
+        "url": "https://github.com/szczurek9/szczur-games-dist/releases/download/zta-v0.29.12.2026/zta-windows.zip",
+        "sha256": "4fc7679585bb593cd35243c453c9be696e6b51f24555d78fc3cd718c95ea584b",
+        "size": 36138408,
+        "executable": "zta.exe"
+      }]
+    }
+  }
+}
