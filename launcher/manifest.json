@@ -1,0 +1,19 @@
+{
+  "id": "launcher",
+  "name": "szczur games launcher",
+  "channels": {
+    "testing": {
+      "version": "0.2.1",
+      "description": "Aktualizacja launchera",
+      "changelog": "Test updatera.",
+      "packages": [{
+        "platform": "windows",
+        "arch": "x64",
+        "url": "https://github.com/szczurek9/szczur-games-dist/releases/download/launcher-v0.2.1/launcher-windows.zip",
+        "sha256": "cfb848388d015b0c2f342251e8b190d09acaf74bcd23753c8944812c716ec25d",
+        "size": 56352151,
+        "executable": "SzczurGamesLauncher.exe"
+      }]
+    }
+  }
+}
