@@ -3,16 +3,16 @@
     "name":  "szczur games launcher",
     "channels":  {
                      "testing":  {
-                                     "version":  "0.4.1",
+                                     "version":  "0.4.2",
                                      "description":  "Aktualizacja launchera",
-                                     "changelog":  "Logo nad Zarządzaj",
+                                     "changelog":  "Dodano ikone launchera",
                                      "packages":  [
                                                       {
                                                           "platform":  "windows",
                                                           "arch":  "x64",
-                                                          "url":  "https://github.com/szczurek9/szczur-games-dist/releases/download/launcher-v0.4.1/launcher-windows.zip",
-                                                          "sha256":  "830c54ea06bff50c25c371f822dce98e3e0da5bf83fc476dc8582d792704832b",
-                                                          "size":  56470442,
+                                                          "url":  "https://github.com/szczurek9/szczur-games-dist/releases/download/launcher-v0.4.2/launcher-windows.zip",
+                                                          "sha256":  "4c6e3251307a9841d079b85312add41a8d3fa0872006c75add808cb971993622",
+                                                          "size":  56477594,
                                                           "executable":  "SzczurGamesLauncher.exe"
                                                       }
                                                   ]
