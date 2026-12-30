@@ -1,11 +1,14 @@
 {
   "id": "zta",
   "name": "Zajeb To Auto",
+  "icon": "icon.png",
+  "screenshots": ["shots/1.png", "shots/2.png", "shots/3.png"],
+  "news": [{"title": "Kolejny update", "date": "2026-12-30", "summary": "Nic sie nie zmienilo XD", "body": "zta"}],
   "channels": {
     "testing": {
       "version": "0.29.12.2026",
-      "description": "ZTA alpha 29122026",
-      "changelog": "Pierwsza wersja w launcherze.",
+      "description": "ZTA Alpha 0.29.12.2026",
+      "changelog": "Nowa wersja",
       "packages": [{
         "platform": "windows",
         "arch": "x64",
