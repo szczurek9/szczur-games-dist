@@ -3,16 +3,16 @@
     "name":  "szczur games launcher",
     "channels":  {
                      "testing":  {
-                                     "version":  "0.4.0",
+                                     "version":  "0.4.1",
                                      "description":  "Aktualizacja launchera",
-                                     "changelog":  "Nowy Home",
+                                     "changelog":  "Logo nad Zarządzaj",
                                      "packages":  [
                                                       {
                                                           "platform":  "windows",
                                                           "arch":  "x64",
-                                                          "url":  "https://github.com/szczurek9/szczur-games-dist/releases/download/launcher-v0.4.0/launcher-windows.zip",
-                                                          "sha256":  "a2385f6beb31cf529714542a99dc926430ae488a8f12a9876831f053f701d5db",
-                                                          "size":  56470497,
+                                                          "url":  "https://github.com/szczurek9/szczur-games-dist/releases/download/launcher-v0.4.1/launcher-windows.zip",
+                                                          "sha256":  "830c54ea06bff50c25c371f822dce98e3e0da5bf83fc476dc8582d792704832b",
+                                                          "size":  56470442,
                                                           "executable":  "SzczurGamesLauncher.exe"
                                                       }
                                                   ]
