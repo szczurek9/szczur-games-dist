@@ -3,16 +3,16 @@
     "name":  "szczur games launcher",
     "channels":  {
                      "testing":  {
-                                     "version":  "0.3.0",
+                                     "version":  "0.3.1",
                                      "description":  "Aktualizacja launchera",
-                                     "changelog":  "Ikona i zrzuty",
+                                     "changelog":  "Poprawka ZIP",
                                      "packages":  [
                                                       {
                                                           "platform":  "windows",
                                                           "arch":  "x64",
-                                                          "url":  "https://github.com/szczurek9/szczur-games-dist/releases/download/launcher-v0.3.0/launcher-windows.zip",
-                                                          "sha256":  "790c2ade94abd1b71f48f66fc9cc20e135421f8e117854754947dcce18a695a4",
-                                                          "size":  56468834,
+                                                          "url":  "https://github.com/szczurek9/szczur-games-dist/releases/download/launcher-v0.3.1/launcher-windows.zip",
+                                                          "sha256":  "b43b4f5800e42da8f2ae085153a129123a0ab0f0243714e2312e84b1447e6969",
+                                                          "size":  56468943,
                                                           "executable":  "SzczurGamesLauncher.exe"
                                                       }
                                                   ]
